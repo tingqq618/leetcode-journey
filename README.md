@@ -12,6 +12,7 @@
 | 题目 | 难度 | 语言 | 状态 | 笔记 |
 | :--- | :--- | :--- | :--- | :--- |
 | [001. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Python | ✅ | [Note](notes/README.md) |
+| [002. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Python | ✅ | [Note](notes/README.md) |
 
 ## 🛠️ 如何开始
 
